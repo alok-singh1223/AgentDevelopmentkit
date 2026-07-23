@@ -1,0 +1,4 @@
+git status
+git remote -v
+git branch
+git push -u origin main
